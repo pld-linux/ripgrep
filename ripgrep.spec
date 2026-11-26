@@ -1,21 +1,21 @@
-%define		crates_ver	15.2.0
+%define		crates_ver	16.0.0
 
 Summary:	Line oriented search tool using Rust's regex library
 Name:		ripgrep
-Version:	15.2.0
+Version:	16.0.0
 Release:	1
 License:	MIT or Unlicense
 Group:		Applications
 Source0:	https://github.com/BurntSushi/ripgrep/archive/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	dfe462fc2253d178f33047be729bf1d3
+# Source0-md5:	7638d41ae1a0a0e91a54e313d1412491
 Source1:	%{name}-crates-%{crates_ver}.tar.xz
-# Source1-md5:	6c678244f757a2ccde63e0b805843162
+# Source1-md5:	e8da9c377412a242467e6f877764ccbe
 URL:		https://github.com/BurntSushi/ripgrep
 BuildRequires:	cargo
 BuildRequires:	rpm-build >= 4.6
 BuildRequires:	rpmbuild(macros) >= 2.050
 BuildRequires:	ruby-asciidoctor
-BuildRequires:	rust >= 1.85
+BuildRequires:	rust >= 1.96
 BuildRequires:	tar >= 1:1.22
 BuildRequires:	xz
 %{?rust_req}
